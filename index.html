@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Surprise For You ❤️</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ========================= -->
+    <!-- 1. HOMEPAGE / HERO SECTION -->
+    <!-- ========================= -->
+
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="content">
+
+            <p class="small-heading">
+                A LITTLE SURPRISE FOR YOU ♡
+            </p>
+
+            <h1>
+                Your special day<br>
+                is almost here...
+            </h1>
+
+            <p class="subtitle">
+                Someone is counting every moment for you.
+            </p>
+
+
+            <!-- COUNTDOWN TIMER -->
+
+            <div class="countdown">
+
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>Minutes</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>Seconds</small>
+                </div>
+
+            </div>
+
+
+            <!-- SURPRISE BUTTON -->
+
+            <button class="surprise-btn" onclick="openSurprise()">
+                Open Your Surprise ♡
+            </button>
+
+            <p class="bottom-text">
+                Made with love, just for you.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- 2. SURPRISE MESSAGE POPUP -->
+    <!-- ========================= -->
+
+    <div class="popup" id="surprisePopup">
+
+        <div class="popup-content">
+
+            <button class="close-btn" onclick="closeSurprise()">
+                ×
+            </button>
+
+            <p class="letter-heading">
+                FOR MY FAVOURITE PERSON ♡
+            </p>
+
+            <h2>Happy Birthday!</h2>
+
+            <p>
+                Happy birthday to the sweetest and most generous soul I have ever met. Wishing you a wonderful year filled with all the happiness you deserve. Thank you for always being there. You're one of the best things life has ever gifted me, and your happiness will always be one of my favourite prayers. ❤️
+            </p>
+
+            <h3>Stay happy always! ❤️</h3>
+
+            <p>With lots of love ♡</p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ========================= -->
+    <!-- 3. PHOTO MEMORIES SECTION -->
+    <!-- ========================= -->
+
+    <section class="memories">
+
+        <div class="memory-heading">
+
+            <p>A LITTLE SPOTLIGHT ON YOU ♡</p>
+
+            <h2>Just Being You</h2>
+
+            <p>
+                Six snapshots, one wonderful person.
+            </p>
+
+        </div>
+
+
+        <!-- PHOTO GALLERY -->
+
+        <div class="gallery">
+
+
+            <div class="photo">
+                <img src="images/i1.jpeg" alt="Memory 1">
+                <p>A little sunshine by the sea🌊</p>
+            </div>
+
+
+            <div class="photo">
+                <img src="images/i2.jpeg" alt="Memory 2">
+                <p>Calm moments, good vibes</p>
+            </div>
+
+
+            <!-- <div class="photo">
+                <img src="images/i3.jpeg" alt="Memory 3">
+                <p>One of a kind</p>
+            </div> -->
+
+
+            <div class="photo">
+                <img src="images/i4.jpeg" alt="Memory 4">
+                <p>That effortless smile.</p>
+            </div>
+
+
+            <div class="photo">
+                <img src="images/i5.jpeg" alt="Memory 5">
+                <p>Effortlessly cool!</p>
+            </div>
+
+
+            <div class="photo">
+                <img src="images/i6.jpeg" alt="Memory 6">
+                <p>Simply being you.</p>
+            </div>
+
+
+            <div class="photo">
+                <img src="images/i7.jpeg" alt="Memory 7">
+                <p>Always finding your own way.</p>
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- 4. FINAL BIRTHDAY WISH -->
+    <!-- ========================= -->
+
+    <section class="final-wish">
+
+        <p class="final-small">
+            ONE LAST THING...
+        </p>
+
+        <h2>
+            Happy Birthday,<br>
+            Dear! ❤️
+        </h2>
+
+        <p>
+            Some friendships are gifts,
+            and you're one of mine.
+
+            No matter where life takes us,
+            I hope we always keep making
+            beautiful memories together.
+        </p>
+
+        <h3>Forever grateful for you ♡</h3>
+
+    </section>
+
+
+
+    <!-- ========================= -->
+    <!-- JAVASCRIPT -->
+    <!-- ========================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
